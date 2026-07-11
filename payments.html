@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<head>
+<html lang="en"><head><style>body {transition: opacity ease-in 0.2s; } 
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+</style>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width">
   <meta name="format-detection" content="telephone=no">
   <link rel="shortcut icon" type="image/ico" href="https://github.com/VsevolodKarpykov/VsevolodKarpykov.github.io/blob/master/visit-card/img/favicon.png?raw=true">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;500&family=Kanit:wght@500&family=Montserrat+Alternates:wght@500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;500&amp;family=Kanit:wght@500&amp;family=Montserrat+Alternates:wght@500&amp;display=swap" rel="stylesheet">
   <style>
     *,
 ::after,
@@ -308,14 +308,19 @@ p {
 }
 
 .methods{
-  max-width: 520px;
+  max-width: 962px;
   margin: 0 auto;
   color: #fffb;
   background-color: #0007;
-  padding: 40px;
+  padding: 30px;
   border-radius: 40px;
   backdrop-filter: blur(10px);
 }
+  @media (max-width: 768px){
+    .methods{
+      padding:   15px
+  }
+  }
 .method{
   font-weight: bold;
 }
@@ -325,6 +330,8 @@ p {
 }
 .copy-value {
 /*  font-style: italic;*/
+  color: #cf8888;
+/*   padding-left: 20px; */
 }
 .copy-value:hover{
   cursor: pointer;
@@ -354,7 +361,7 @@ p {
       <div class="h1">Payment methods</div>     
       <div class="methods">
         
-        <div class="method">Paypal / Skrill</div>
+        <div class="method">Paypal / Skrill / Neteller</div>
         <div class="method-value">
           <div class="copy-value">vsevolod.karpykov@gmail.com</div>
         </div>
@@ -372,13 +379,12 @@ p {
 
         <div class="method">Crypto</div>
         <div class="method-value">
-        BTC - <div class="copy-value">bc1q4mskzp5un83t9q8sp9y0qdrc4354j7lvzq28c9</div>
-        ETH (USDT ERC-20, USDC, AVAX) - <div class="copy-value">0x3deb09cce0483090c6346cbb8ef515d6402d4352</div>
-        LTC - <div class="copy-value">ltc1q4d83calhrsclzr4wsza2sd4f237ueet2x8w6fn</div>
-        TRX (USDT TRC-20) - <div class="copy-value">TNRqFD6a3d9UTC2G1XHccCKxv4EuNpGJbB</div>
-        BCH - <div class="copy-value">qrjjqt7pgy8ap9c3ry87paad64kpc8dvqgg62jt3yr</div>
-        DASH - <div class="copy-value">Xd7D9NXQg4hZcb8w3D6xH7yYiwaVu6S27v</div>
-        DOGE - <div class="copy-value">D8Ngc5Pm1WA2m9CzTmjasCrTznkKhJcTsm</div>
+        Bitcoin: <div class="copy-value">bc1qdvtklqluq7ns0xs9xh57x0metatgmllrgevnty</div>
+        USDT, USDC, DAI, BUSD, TUSD (ERC-20 / BEP-20 / Polygon / Avalanche):
+        <div class="copy-value">0x9b4fD3860b5995d1a19Efd0DE6afb09B226D8141</div>
+        USDT, USDC (TRC-20): <div class="copy-value">TSaLKfoZtDfkvGtgvSgRmE155PPdGxT9M2</div>
+        USDT, USDC (Solana): <div class="copy-value">HqqMrTUD7NBwDbEVtrDhUkLnQrZ79SLKwoagn5ZMbfuq</div>
+        USDT (Ton): <div class="copy-value">UQDAGTDtg7J0yO-i8ZLASk2iMiC9DmDsSPLsxyTaTCx4kI7D</div>
         </div>
       </div>
     </div>
@@ -393,6 +399,9 @@ p {
       }
     }
   </script>
-</body>
+
+
+
+</body></html>
 
 </html>
