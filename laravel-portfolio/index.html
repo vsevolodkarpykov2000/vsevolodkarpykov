@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Vsevolod Karpykov, PHP and Laravel developer. Web applications, REST APIs, and internal tools.">
+  <meta name="theme-color" content="#192723">
+  <title>Vsevolod Karpykov — PHP / Laravel Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <header class="masthead" id="top" tabindex="-1">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top" aria-label="Vsevolod Karpykov, back to top"><span aria-hidden="true">VK<span class="brand-dot">.</span></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="marker" aria-hidden="true"></span> Vsevolod Karpykov</p>
+          <h1 id="hero-title">PHP / Laravel<br><em>Developer.</em></h1>
+          <p class="intro">I build web application backends, REST APIs, and internal tools with PHP and Laravel.</p>
+          <a class="hero-link" href="#projects">View projects <span aria-hidden="true">↘</span></a>
+        </div>
+        <figure class="editor" aria-label="Example Laravel route for listing projects">
+          <figcaption class="editor-bar">
+            <span class="editor-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>routes/api.php</span>
+            <span class="editor-language">PHP</span>
+          </figcaption>
+          <div class="editor-code">
+            <div class="line-numbers" aria-hidden="true">1<br>2<br>3<br>4<br>5<br>6<br>7<br>8</div>
+            <pre><code><span class="syntax-keyword">&lt;?php</span>
+
+<span class="syntax-keyword">use</span> App&#92;Http&#92;Controllers&#92;ProjectIndex;
+
+<span class="syntax-class">Route</span>::<span class="syntax-call">get</span>(
+    <span class="syntax-string">'/projects'</span>,
+    <span class="syntax-class">ProjectIndex</span>::<span class="syntax-keyword">class</span>,
+);</code></pre>
+          </div>
+          <div class="editor-status"><span><i aria-hidden="true"></i> Laravel</span><span>routes / api.php</span></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="collection wrap" id="projects" aria-labelledby="projects-title" tabindex="-1">
+      <div class="collection-header">
+        <p class="eyebrow section-label">Portfolio</p>
+        <h2 id="projects-title">Last Projects</h2>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <a target="_blank" class="project-link" href="https://tracking.sendapost.com.gh/portal?number=233411366930">
+            <img class="project-photo" src="img/sp1.svg" alt="" width="960" height="640" decoding="async">
+            <h3>Senda Post</h3>
+          </a>
+          <p>A complex web application for the logistics company Senda Post in Ghana (similar to Ukraine’s Nova Poshta), featuring a public parcel-tracking portal, an administrative panel for staff (administrators, operators, couriers, etc.), a B2B dashboard, and an API for a user-facing mobile app.</p>
+          <ul class="tags" aria-label="Technologies"><li>Laravel</li><li>MySQL</li><li>REST API</li></ul>
+        </article>
+
+        <article class="project">
+          <a target="_blank" class="project-link" href="https://didovabochka.com/lvov/meat">
+            <img class="project-photo" src="img/db2.png" alt="" width="960" height="640" decoding="async">
+            <h3>Didova Bochka</h3>
+          </a>
+          <p>A food delivery website for all of Ukraine, featuring an administrative panel, a personal account for couriers, and an API for a customer mobile app.</p>
+          <ul class="tags" aria-label="Technologies"><li>Laravel</li><li>MySQL</li><li>REST API</li></ul>
+        </article>
+
+        <article class="project">
+          <a target="_blank" class="project-link" href="https://greenvacations.pt/">
+            <img class="project-photo" src="img/gv1.png" alt="" width="960" height="640" decoding="async">
+            <h3>Green Vacations</h3>
+          </a>
+          <p>A website for travelers in Portugal that offers various booking options (apartments, excursions, car rentals, etc.). The service consists of a booking aggregator, an admin panel, and a personal dashboard for hosts, who can list their properties on the site.</p>
+          <ul class="tags" aria-label="Technologies"><li>Laravel</li><li>MySQL</li></ul>
+        </article>
+
+        <article class="project">
+          <a target="_blank" class="project-link" href="https://www.loecsen.com/">
+            <img class="project-photo" src="img/loecsen.png" alt="" width="960" height="640" decoding="async">
+            <h3>Loecsen</h3>
+          </a>
+          <p>A website for learning foreign languages, featuring a personal user account, a study plan tailored to the user's proficiency level, and a way to track learning progress (milestones and achievements).</p>
+          <ul class="tags" aria-label="Technologies"><li>Laravel</li><li>MySQL</li></ul>
+        </article>
+
+        <article class="project">
+          <a target="_blank" class="project-link" href="https://keepincrm.com/">
+            <img class="project-photo" src="img/uacrm.png" alt="" width="960" height="640" decoding="async">
+            <h3>KeepIn CRM</h3>
+          </a>
+          <p>Ukrainian CRM for small and medium-sized businesses with automation. There are many features in 1 system: leads, clients, supplies, supplies, warehouse, finance, documents, deliveries and more.</p>
+          <ul class="tags" aria-label="Technologies"><li>Laravel</li><li>PostgreSQL</li><li>React</li><li>Sanctum</li><li>REST API</li></ul>
+        </article>
+
+        <article class="project">
+          <a target="_blank" class="project-link" href="https://play.google.com/store/apps/details?id=io.birota.tivelo">
+            <img class="project-photo" src="img/tivelo.png" alt="" width="960" height="640" decoding="async">
+            <h3>Ti vélo</h3>
+          </a>
+          <p>Development of a REST API for a mobile application for managing bicycle trips</p>
+          <ul class="tags" aria-label="Technologies"><li>Laravel</li><li>REST API</li><li>Sanctum</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title" tabindex="-1">
+      <div class="wrap about-inner">
+        <div>
+          <p class="eyebrow section-label">About</p>
+          <h2 id="about-title">Vsevolod Karpykov</h2>
+          <p>I work with PHP and Laravel, focusing on server-side logic, data modeling, and API design.</p>
+        </div>
+        <dl class="skills">
+          <div><dt>Backend</dt><dd>PHP · Laravel · REST API</dd></div>
+          <div><dt>Databases</dt><dd>MySQL · PostgreSQL · Eloquent</dd></div>
+          <div><dt>Development and testing</dt><dd>Git · Composer · PHPUnit</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap page-footer">
+    <span>Vsevolod Karpykov <span class="footer-divider">/</span> PHP &amp; Laravel</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>

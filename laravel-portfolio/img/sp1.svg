@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="736" viewBox="0 0 1040 736" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">SendaPost Business Portal shipment form</title>
+  <desc id="desc">A crisp illustration of the shipment creation page, with the portal navigation menu and five-step progress indicator.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1040" y2="736" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#faf8f3"/><stop offset="1" stop-color="#faf8f3"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff641f"/><stop offset="1" stop-color="#ff641f"/>
+    </linearGradient>
+    <filter id="shadow" x="230" y="142" width="792" height="579" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset dy="8"/><feGaussianBlur stdDeviation="12"/><feComposite in2="hardAlpha" operator="out"/><feColorMatrix type="matrix" values="0 0 0 0 0.12 0 0 0 0 0.25 0 0 0 0 0.43 0 0 0 0.10 0"/><feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/><feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="1040" height="736" rx="20" fill="url(#canvas)"/>
+  <path d="M0 20C0 8.954 8.954 0 20 0h216v736H20c-11.046 0-20-8.954-20-20V20Z" fill="#fff"/>
+  <path d="M235.5 0v736" stroke="#e5e5e5"/>
+
+  <!-- Brand and portal menu -->
+  <svg x="28" y="39" width="180" height="22" viewBox="0 0 123 15">
+<rect width="123" height="15" fill="#C4C4C4"/>
+<path d="M-426.181 -138.3C-426.181 -139.405 -425.285 -140.3 -424.181 -140.3H6277.82C6278.92 -140.3 6279.82 -139.405 6279.82 -138.3V3965.7C6279.82 3966.8 6278.92 3967.7 6277.82 3967.7H-424.181C-425.285 3967.7 -426.181 3966.8 -426.181 3965.7V-138.3Z" fill="#EDEDED"/>
+<g clip-path="url(#clip0_27_38)">
+<rect width="375" height="812" transform="translate(-127.181 -63.3)" fill="white"/>
+<path d="M6.03981 15C4.97314 15 4.00981 14.8133 3.14981 14.44C2.29647 14.06 1.59314 13.52 1.03981 12.82C0.493139 12.1133 0.146473 11.2733 -0.000193596 10.3L2.83981 9.88C3.03981 10.7067 3.45314 11.3433 4.07981 11.79C4.70647 12.2367 5.41981 12.46 6.21981 12.46C6.66647 12.46 7.09981 12.39 7.51981 12.25C7.93981 12.11 8.28314 11.9033 8.54981 11.63C8.82314 11.3567 8.95981 11.02 8.95981 10.62C8.95981 10.4733 8.93647 10.3333 8.88981 10.2C8.84981 10.06 8.77981 9.93 8.67981 9.81C8.57981 9.69 8.43647 9.57666 8.24981 9.47C8.06981 9.36333 7.83981 9.26666 7.55981 9.18L3.81981 8.08C3.53981 8 3.21314 7.88666 2.83981 7.74C2.47314 7.59333 2.11647 7.38333 1.76981 7.11C1.42314 6.83666 1.13314 6.47666 0.899806 6.03C0.67314 5.57666 0.559806 5.00666 0.559806 4.32C0.559806 3.35333 0.80314 2.55 1.28981 1.91C1.77647 1.27 2.42647 0.793329 3.23981 0.479997C4.05314 0.166663 4.95314 0.0133295 5.93981 0.0199966C6.93314 0.0333295 7.81981 0.20333 8.59981 0.529996C9.37981 0.856663 10.0331 1.33333 10.5598 1.96C11.0865 2.58 11.4665 3.34 11.6998 4.24L8.75981 4.74C8.65314 4.27333 8.45647 3.88 8.16981 3.56C7.88314 3.24 7.53981 2.99666 7.13981 2.83C6.74647 2.66333 6.33314 2.57333 5.89981 2.56C5.47314 2.54666 5.06981 2.60666 4.68981 2.74C4.31647 2.86666 4.00981 3.05333 3.76981 3.3C3.53647 3.54666 3.41981 3.84 3.41981 4.18C3.41981 4.49333 3.51647 4.75 3.70981 4.95C3.90314 5.14333 4.14647 5.3 4.43981 5.42C4.73314 5.54 5.03314 5.64 5.33981 5.72L7.83981 6.4C8.21314 6.5 8.62647 6.63333 9.07981 6.8C9.53314 6.96 9.96647 7.18666 10.3798 7.48C10.7998 7.76666 11.1431 8.14666 11.4098 8.62C11.6831 9.09333 11.8198 9.69333 11.8198 10.42C11.8198 11.1933 11.6565 11.87 11.3298 12.45C11.0098 13.0233 10.5765 13.5 10.0298 13.88C9.48314 14.2533 8.86314 14.5333 8.16981 14.72C7.48314 14.9067 6.77314 15 6.03981 15ZM13.8178 14.7V0.299996H23.2178V2.84H16.5378V5.92H22.0178V8.46H16.5378V12.16H23.2178V14.7H13.8178ZM25.4146 14.7V0.299996H28.1746L34.4347 9.9V0.299996H37.1946V14.7H34.4347L28.1746 5.1V14.7H25.4146ZM39.785 14.7V0.299996H44.445C44.5583 0.299996 44.7916 0.30333 45.145 0.309997C45.4983 0.316663 45.8383 0.339996 46.165 0.379996C47.325 0.519997 48.3083 0.92333 49.115 1.59C49.9216 2.25666 50.535 3.10333 50.955 4.13C51.375 5.15666 51.585 6.28 51.585 7.5C51.585 8.72 51.375 9.84333 50.955 10.87C50.535 11.8967 49.9216 12.7433 49.115 13.41C48.3083 14.0767 47.325 14.48 46.165 14.62C45.8383 14.66 45.4983 14.6833 45.145 14.69C44.7916 14.6967 44.5583 14.7 44.445 14.7H39.785ZM42.545 12.14H44.445C44.625 12.14 44.8683 12.1367 45.175 12.13C45.4816 12.1167 45.7583 12.0867 46.005 12.04C46.6316 11.9133 47.1416 11.62 47.535 11.16C47.935 10.7 48.2283 10.1467 48.415 9.5C48.6083 8.85333 48.705 8.18666 48.705 7.5C48.705 6.78 48.605 6.09666 48.405 5.45C48.2116 4.80333 47.915 4.25666 47.515 3.81C47.115 3.36333 46.6116 3.08 46.005 2.96C45.7583 2.90666 45.4816 2.87666 45.175 2.87C44.8683 2.86333 44.625 2.86 44.445 2.86H42.545V12.14ZM52.3936 14.7L56.7936 0.299996H60.8536L65.2536 14.7H62.4536L58.5336 2H59.0536L55.1936 14.7H52.3936ZM55.0336 11.7V9.16H62.6336V11.7H55.0336ZM70.6498 14.7V0.299996H76.7298C76.8698 0.299996 77.0565 0.306663 77.2898 0.319996C77.5298 0.326663 77.7431 0.346663 77.9298 0.379996C78.7898 0.51333 79.4931 0.796663 80.0398 1.23C80.5931 1.66333 80.9998 2.21 81.2598 2.87C81.5198 3.52333 81.6498 4.25333 81.6498 5.06C81.6498 5.86666 81.5165 6.6 81.2498 7.26C80.9898 7.91333 80.5831 8.45666 80.0298 8.89C79.4831 9.32333 78.7831 9.60666 77.9298 9.74C77.7431 9.76666 77.5298 9.78666 77.2898 9.8C77.0498 9.81333 76.8631 9.82 76.7298 9.82H73.3698V14.7H70.6498ZM73.3698 7.28H76.6098C76.7498 7.28 76.9031 7.27333 77.0698 7.26C77.2365 7.24666 77.3898 7.22 77.5298 7.18C77.8965 7.08 78.1798 6.91333 78.3798 6.68C78.5798 6.44 78.7165 6.17666 78.7898 5.89C78.8698 5.59666 78.9098 5.32 78.9098 5.06C78.9098 4.8 78.8698 4.52666 78.7898 4.24C78.7165 3.94666 78.5798 3.68333 78.3798 3.45C78.1798 3.21 77.8965 3.04 77.5298 2.94C77.3898 2.9 77.2365 2.87333 77.0698 2.86C76.9031 2.84666 76.7498 2.84 76.6098 2.84H73.3698V7.28ZM89.6376 15C88.1976 15 86.9543 14.6867 85.9076 14.06C84.8676 13.4333 84.0643 12.5567 83.4976 11.43C82.9376 10.3033 82.6576 8.99333 82.6576 7.5C82.6576 6.00666 82.9376 4.69666 83.4976 3.57C84.0643 2.44333 84.8676 1.56666 85.9076 0.939997C86.9543 0.31333 88.1976 -3.33786e-06 89.6376 -3.33786e-06C91.0776 -3.33786e-06 92.3176 0.31333 93.3576 0.939997C94.4043 1.56666 95.2076 2.44333 95.7676 3.57C96.3343 4.69666 96.6176 6.00666 96.6176 7.5C96.6176 8.99333 96.3343 10.3033 95.7676 11.43C95.2076 12.5567 94.4043 13.4333 93.3576 14.06C92.3176 14.6867 91.0776 15 89.6376 15ZM89.6376 12.44C90.5509 12.4533 91.311 12.2567 91.9176 11.85C92.5243 11.4433 92.9776 10.8667 93.2776 10.12C93.5843 9.37333 93.7376 8.5 93.7376 7.5C93.7376 6.5 93.5843 5.63333 93.2776 4.9C92.9776 4.16666 92.5243 3.59666 91.9176 3.19C91.311 2.78333 90.5509 2.57333 89.6376 2.56C88.7243 2.54666 87.9643 2.74333 87.3576 3.15C86.751 3.55666 86.2943 4.13333 85.9876 4.88C85.6876 5.62666 85.5376 6.5 85.5376 7.5C85.5376 8.5 85.6876 9.36666 85.9876 10.1C86.2943 10.8333 86.751 11.4033 87.3576 11.81C87.9643 12.2167 88.7243 12.4267 89.6376 12.44ZM103.854 15C102.787 15 101.824 14.8133 100.964 14.44C100.111 14.06 99.4072 13.52 98.8539 12.82C98.3072 12.1133 97.9605 11.2733 97.8139 10.3L100.654 9.88C100.854 10.7067 101.267 11.3433 101.894 11.79C102.521 12.2367 103.234 12.46 104.034 12.46C104.481 12.46 104.914 12.39 105.334 12.25C105.754 12.11 106.097 11.9033 106.364 11.63C106.637 11.3567 106.774 11.02 106.774 10.62C106.774 10.4733 106.751 10.3333 106.704 10.2C106.664 10.06 106.594 9.93 106.494 9.81C106.394 9.69 106.251 9.57666 106.064 9.47C105.884 9.36333 105.654 9.26666 105.374 9.18L101.634 8.08C101.354 8 101.027 7.88666 100.654 7.74C100.287 7.59333 99.9305 7.38333 99.5839 7.11C99.2372 6.83666 98.9472 6.47666 98.7139 6.03C98.4872 5.57666 98.3739 5.00666 98.3739 4.32C98.3739 3.35333 98.6172 2.55 99.1039 1.91C99.5905 1.27 100.241 0.793329 101.054 0.479997C101.867 0.166663 102.767 0.0133295 103.754 0.0199966C104.747 0.0333295 105.634 0.20333 106.414 0.529996C107.194 0.856663 107.847 1.33333 108.374 1.96C108.901 2.58 109.281 3.34 109.514 4.24L106.574 4.74C106.467 4.27333 106.271 3.88 105.984 3.56C105.697 3.24 105.354 2.99666 104.954 2.83C104.561 2.66333 104.147 2.57333 103.714 2.56C103.287 2.54666 102.884 2.60666 102.504 2.74C102.131 2.86666 101.824 3.05333 101.584 3.3C101.351 3.54666 101.234 3.84 101.234 4.18C101.234 4.49333 101.331 4.75 101.524 4.95C101.717 5.14333 101.961 5.3 102.254 5.42C102.547 5.54 102.847 5.64 103.154 5.72L105.654 6.4C106.027 6.5 106.441 6.63333 106.894 6.8C107.347 6.96 107.781 7.18666 108.194 7.48C108.614 7.76666 108.957 8.14666 109.224 8.62C109.497 9.09333 109.634 9.69333 109.634 10.42C109.634 11.1933 109.471 11.87 109.144 12.45C108.824 13.0233 108.391 13.5 107.844 13.88C107.297 14.2533 106.677 14.5333 105.984 14.72C105.297 14.9067 104.587 15 103.854 15ZM114.972 14.7V2.84H110.432V0.299996H122.232V2.84H117.692V14.7H114.972Z" fill="#20252B"/>
+</g>
+<defs>
+<clipPath id="clip0_27_38">
+<rect width="375" height="812" fill="white" transform="translate(-127.181 -63.3)"/>
+</clipPath>
+</defs>
+</svg>
+
+  <rect x="17" y="105" width="202" height="48" rx="11" fill="url(#brand)"/>
+  <path d="M37 129h15m-7.5-7.5v15" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="62" y="134" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Create shipment</text>
+  <path d="m197 124 8 8m0-8-8 8" stroke="#e5e5e5" stroke-width="1.6" stroke-linecap="round"/>
+
+  <text x="28" y="190" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">MAIN MENU</text>
+  <g fill="none" stroke="#6f7479" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="30" y="216" width="15" height="15" rx="3"/><path d="M37.5 216v15M30 223.5h15"/>
+    <path d="m32 257 6-3.5 6 3.5v7l-6 3.5-6-3.5v-7Z"/><path d="m32 257 6 3.5 6-3.5m-6 3.5v7"/>
+    <path d="M29 296h13l4 5v7H29v-12Zm3 12v4m9-4v4m-9-16v5m7-5v5"/>
+    <path d="M38 338a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/><path d="M38 341v4l3 2"/>
+    <rect x="30" y="377" width="16" height="15" rx="3"/><circle cx="38" cy="382" r="2.5"/><path d="M33 389c1.2-2.5 8.8-2.5 10 0"/>
+    <path d="M32 444h13v16H32zM35 444v-4h7v4m-7 5h7m-7 4h7"/>
+    <circle cx="38" cy="489" r="6"/><circle cx="34" cy="486" r="1"/><circle cx="42" cy="486" r="1"/><path d="M34 492c2.5-2 5.5-2 8 0"/>
+    <circle cx="38" cy="532" r="7"/><path d="m38 528 1.2 2.6 2.8.4-2 2 .5 2.8-2.5-1.3-2.5 1.3.5-2.8-2-2 2.8-.4L38 528Z"/>
+  </g>
+  <g fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">
+    <text x="58" y="229">Dashboard</text><text x="58" y="269">Shipments</text>
+    <text x="58" y="309">Courier pickups</text><text x="58" y="349">Addresses</text>
+    <text x="58" y="389">Contacts</text><text x="58" y="457">Company</text>
+    <text x="58" y="497">Users</text><text x="58" y="540">Settings</text>
+  </g>
+  <text x="28" y="424" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">MANAGE</text>
+
+  <!-- Portal header -->
+  <rect x="262" y="23" width="390" height="42" rx="10" fill="#fff" stroke="#e5e5e5"/>
+  <circle cx="282" cy="44" r="6" stroke="#6f7479" stroke-width="1.7"/><path d="m286.5 48.5 4 4" stroke="#6f7479" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="302" y="49" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="12">Search by shipment number, order number or recipient</text>
+  <circle cx="955" cy="44" r="16" fill="#faf8f3"/><text x="955" y="48" text-anchor="middle" fill="#ff641f" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700">BW</text>
+
+  <text x="263" y="104" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="12">Shipments  /  Create shipment</text>
+  <text x="263" y="141" fill="#ff641f" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">NEW SHIPMENT</text>
+  <text x="263" y="178" fill="#20252b" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8">Create new shipment</text>
+  <text x="263" y="201" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="13">Enter the shipment details. Review before creating the shipment.</text>
+
+  <!-- Five-step progress -->
+  <g filter="url(#shadow)"><rect x="258" y="222" width="756" height="94" rx="15" fill="#fff" stroke="#e5e5e5"/></g>
+  <path d="M325 265h620" stroke="#e5e5e5" stroke-width="2"/>
+  <path d="M325 265h155" stroke="#ff641f" stroke-width="2"/>
+  <circle cx="325" cy="265" r="17" fill="#ff641f"/><circle cx="480" cy="265" r="17" fill="#faf8f3" stroke="#e5e5e5"/>
+  <circle cx="635" cy="265" r="17" fill="#faf8f3" stroke="#e5e5e5"/><circle cx="790" cy="265" r="17" fill="#faf8f3" stroke="#e5e5e5"/><circle cx="945" cy="265" r="17" fill="#faf8f3" stroke="#e5e5e5"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle"><text x="325" y="269" fill="#fff">1</text><text x="480" y="269" fill="#6f7479">2</text><text x="635" y="269" fill="#6f7479">3</text><text x="790" y="269" fill="#6f7479">4</text><text x="945" y="269" fill="#6f7479">5</text></g>
+  <g font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle"><text x="325" y="295" fill="#ff641f">Sender</text><text x="480" y="295" fill="#6f7479">Recipient</text><text x="635" y="295" fill="#6f7479">Cargo details</text><text x="790" y="295" fill="#6f7479">Payment</text><text x="945" y="295" fill="#6f7479">Review</text></g>
+
+  <!-- Sender step panel -->
+  <g filter="url(#shadow)"><rect x="258" y="334" width="756" height="382" rx="15" fill="#fff" stroke="#e5e5e5"/></g>
+  <path d="M259 383h754" stroke="#e5e5e5"/>
+  <text x="281" y="364" fill="#ff641f" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">STEP 1 OF 5</text>
+  <text x="974" y="364" text-anchor="end" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="11">Required fields are marked with *</text>
+  <rect x="281" y="403" width="42" height="42" rx="11" fill="#faf8f3"/><text x="302" y="429" text-anchor="middle" fill="#ff641f" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">01</text>
+  <text x="338" y="422" fill="#20252b" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Sender details</text>
+  <text x="338" y="443" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="12">Tell us who is sending this shipment and how it will be handed over.</text>
+
+  <text x="281" y="484" fill="#20252b" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">Sender company <tspan fill="#E35E64">*</tspan></text>
+  <text x="668" y="484" fill="#20252b" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">Contact person <tspan fill="#E35E64">*</tspan></text>
+  <rect x="281" y="495" width="355" height="43" rx="9" fill="#fff" stroke="#e5e5e5"/>
+  <rect x="668" y="495" width="322" height="43" rx="9" fill="#fff" stroke="#e5e5e5"/>
+  <rect x="297" y="509" width="15" height="15" rx="3" stroke="#6f7479" stroke-width="1.5"/><path d="M301 524v-5h7v5m-4-15v3m-3 0h7" stroke="#6f7479" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="322" y="522" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="12">Select a company</text>
+  <path d="m608 513 5 5 5-5" stroke="#6f7479" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="684" y="522" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="12">Full name</text>
+
+  <text x="281" y="573" fill="#20252b" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">Phone number <tspan fill="#E35E64">*</tspan></text>
+  <rect x="281" y="584" width="355" height="43" rx="9" fill="#fff" stroke="#e5e5e5"/>
+  <text x="298" y="611" fill="#20252b" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">+233</text>
+  <path d="M345 590v31" stroke="#e5e5e5"/>
+  <text x="359" y="611" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="12">Enter nine digits</text>
+
+  <rect x="668" y="584" width="322" height="76" rx="10" fill="#faf8f3"/>
+  <circle cx="690" cy="607" r="9" fill="#faf8f3"/><path d="M690 602v10m-5-5h10" stroke="#ff641f" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="708" y="610" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">Your shipment, step by step</text>
+  <text x="685" y="634" fill="#6f7479" font-family="Inter, Arial, sans-serif" font-size="10">A clear five-step form keeps details organized.</text>
+</svg>
